@@ -2,7 +2,7 @@
 ## Hey 👋🙂!
 We just learned how to create a StoryBoard file, and if you did everything correctly you must now have your own file.
 We did also learned how to edit the file that we have made.
-Now, Lets talk about the edit. When you edit your `StoryBoard` file, you must use the editor.
+Now, Lets talk about the editor. When you edit your `StoryBoard` file, you must use the editor.
 
 ## What is the editor ?
 Its GUI window that have a very easy-to-use tools for editing your StoryBoard UI.
