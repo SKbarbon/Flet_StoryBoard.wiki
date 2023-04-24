@@ -13,9 +13,3 @@ The different between both of them is:
 - Not a waste of time.
 - Every changes is on a real-time preview. Unlike coding the UI that need to reRun the code every time.
 - With StoryBoard, make the UI without coding.
-
-# Roadmap of learning on docs 🏎️.
-
-1- What is a `StoryBoard` file: [StoryBoard file](https://github.com/SKbarbon/Flet_StoryBoard/wiki/A---Start--with-StoryBoard-file)
-
-2- 
