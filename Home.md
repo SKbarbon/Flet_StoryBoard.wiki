@@ -3,7 +3,7 @@ Hi, this is the docs of `Flet_StoryBoard`, It is organised by simple steps. Foll
 Flet StoryBoard is a python library that allow you to build your UI using easy-to-use tools.
 It use `flet` library as a front-end.
 
-## How it it work ?
+## How is it work ?
 When you create a StoryBoard it create a file with `.fletsb` format that save all your StoryBoard content.
 After that, you can edit your StoryBoard on any time using the editor, or load it on your app using easy and simple way.
 
