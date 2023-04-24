@@ -16,8 +16,6 @@ The different between both of them is:
 
 # Roadmap of learning on docs 🏎️.
 
-1- What is a `StoryBoard` file:
-
-[StoryBoard file](https://github.com/SKbarbon/Flet_StoryBoard/wiki/Start---StoryBoard-file)
+1- What is a `StoryBoard` file: [StoryBoard file](https://github.com/SKbarbon/Flet_StoryBoard/wiki/Start---StoryBoard-file)
 
 2- 
