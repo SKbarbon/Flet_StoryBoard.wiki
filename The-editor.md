@@ -28,4 +28,4 @@ There is a top bar that contain multiple buttons.
 
 On the center, there is a button where you can add/browser the pages on the StoryBoard.
 
-[Next](https://example.com)
+[Next](https://github.com/SKbarbon/Flet_StoryBoard/wiki/Load-StoryBoard-on-your-app)
