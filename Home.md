@@ -9,7 +9,9 @@ After that, you can edit your StoryBoard on any time using the editor, or load i
 
 ## What is the main difference between coding the UI or using StoryBoard ?
 The different between both of them is:
-- if you are a full-stack person, you will be doing two tasks, the back-end and the front-end. But with StoryBoard we can call that a task! Its so simple.
+- if you are a full-stack person, you will be doing two tasks, the back-end and the front-end. But with StoryBoard we cant call that a task! Its so simple.
+- Not a waste of time.
+- Every changes is on a real-time preview. Unlike coding the UI that need to reRun the code every time.
 - With StoryBoard, make the UI without coding.
 
 # Roadmap of learning on docs 🏎️.
