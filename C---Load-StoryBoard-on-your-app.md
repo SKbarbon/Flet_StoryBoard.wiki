@@ -1,3 +1,4 @@
+[previous](https://github.com/SKbarbon/Flet_StoryBoard/wiki/B---The-editor)
 
 ## ok 😇..
 After you save your changes on the StoryBoard editor, you may want to load it on your app.
