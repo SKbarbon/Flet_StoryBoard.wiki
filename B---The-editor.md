@@ -1,4 +1,4 @@
-[previous](https://github.com/SKbarbon/Flet_StoryBoard/wiki/Start---StoryBoard-file)
+[previous](https://github.com/SKbarbon/Flet_StoryBoard/wiki/A---Start--with-StoryBoard-file)
 ## Hey 👋🙂!
 We just learned how to create a StoryBoard file, and if you did everything correctly you must now have your own file.
 We did also learned how to edit the file that we have made.
