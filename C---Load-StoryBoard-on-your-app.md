@@ -23,3 +23,4 @@ So simple right 🤯‽!
 
 You might asking, what is `StoryBoard` class that in the `main` function args ?
 Follow this to know: 
+[Next](https://github.com/SKbarbon/Flet_StoryBoard/wiki/D---%60StoryBoard%60-class)
