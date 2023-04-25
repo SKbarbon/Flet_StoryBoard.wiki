@@ -26,6 +26,6 @@ You can use your file with 2 main things.
 python3 -m Flet_StoryBoard.edit your_file.fletsb
 ```
 
-2- Load it on your app. You must learn that on the next docs.
+2- Load it on your app. You must learn that on the next docs. [Load a StoryBoard](https://github.com/SKbarbon/Flet_StoryBoard/wiki/C---Load-StoryBoard-on-your-app)
 
 [Next](https://github.com/SKbarbon/Flet_StoryBoard/wiki/B---The-editor)
