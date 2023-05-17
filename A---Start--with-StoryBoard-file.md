@@ -14,7 +14,7 @@ pip install Flet_StoryBoard
 
 3- Create your own StoryBoard file.
 ```cmd
-python3 -m Flet_StoryBoard.edit
+python3 -m fletsb.edit
 ```
 
 Now you must see a window that have some instructions. Follow the instructions step by step and then you must see your file.
@@ -23,7 +23,7 @@ Now you must see a window that have some instructions. Follow the instructions s
 You can use your file with 2 main things.
 1- Edit it, using this command:
 ```cmd
-python3 -m Flet_StoryBoard.edit your_file.fletsb
+python3 -m fletsb.edit your_file.fletsb
 ```
 
 2- Load it on your app. You must learn that on the next docs. [Load a StoryBoard](https://github.com/SKbarbon/Flet_StoryBoard/wiki/C---Load-StoryBoard-on-your-app)
