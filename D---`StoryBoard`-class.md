@@ -3,7 +3,7 @@ When you make a target function for the `LoadStoryBoard` class, you put on this 
 Like on this code:
 
 ```python
-from Flet_StoryBoard import LoadStoryBoard, StoryBoard
+from fletsb import LoadStoryBoard, StoryBoard
 
 def main (st:StoryBoard): # Here you can see an arg with `StoryBoard` typed class
     pass
@@ -26,7 +26,7 @@ There are many functions that this `StoryBoard` class contain, like:
 For example:
 
 ```python
-from Flet_StoryBoard import LoadStoryBoard, StoryBoard
+from fletsb import LoadStoryBoard, StoryBoard
 
 def main (st:StoryBoard):
     st.add_function(function_name="my_print", function=print)
@@ -38,7 +38,7 @@ LoadStoryBoard(main, "myUI.fletsb")
 `get_point` function allow to get point where some data may be in. Like on TextField there is an option where you can make the Text of the Field be saved on a place called "point", you can rename this point on the editor then you can call it using `StoryBoard` class and this function. For code example:
 
 ```python
-from Flet_StoryBoard import LoadStoryBoard, StoryBoard
+from fletsb import LoadStoryBoard, StoryBoard
 
 def main (st:StoryBoard):
     my_point = st.get_point(point_name="my_point")
@@ -53,7 +53,7 @@ LoadStoryBoard(main, "myUI.fletsb")
 `add_flet_control` function allow you to add external `flet` control on the storyBoard. For code example:
 
 ```python
-from Flet_StoryBoard import LoadStoryBoard, StoryBoard
+from fletsb import LoadStoryBoard, StoryBoard
 import flet
 
 def main (st:StoryBoard):
