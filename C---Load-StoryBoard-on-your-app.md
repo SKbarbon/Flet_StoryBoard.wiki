@@ -10,7 +10,7 @@ This is a code example of how you would like to load the file:
 
 ```python
 # import the library
-from Flet_StoryBoard import LoadStoryBoard, StoryBoard
+from fletsb import LoadStoryBoard, StoryBoard
 
 # create a target function of the front-end
 def main (st:StoryBoard):
